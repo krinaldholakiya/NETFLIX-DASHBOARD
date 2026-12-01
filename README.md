@@ -281,7 +281,6 @@ If you reuse this project, please provide appropriate credit to the original aut
 ### Krinal Dholakiya
 
 [!\[GitHub](https://img.shields.io/badge/GitHub-krinaldholakiya-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/krinaldholakiya)
-[!\[LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/)
 
 > \*"Every dashboard tells a story — every insight creates an opportunity."\*
 
@@ -305,8 +304,6 @@ If you reuse this project, please provide appropriate credit to the original aut
 <div align="center">
 
 *Made with ❤️ 
-
-**⭐ If you find this project useful, consider giving the repository a star!**
 
 </div>
 
